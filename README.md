@@ -65,25 +65,25 @@ An interactive dashboard was developed using Streamlit to explore the customer s
 
 Displays the distribution of customers across the three segments.
 
-![Customer Distribution](images/customer_distribution.png)
+![Customer Distribution](images/customer-distribution.png)
 
 **2. Spending vs Purchases**
 
 Shows the relationship between the number of purchases and total customer spending.
 
-![Spending vs Purchases](images/spending_vs_purchases.png)
+![Spending vs Purchases](images/spending-vs-purchases.png)
 
 **3. Recency vs Spending**
 
 Visualizes the relationship between purchase recency and customer spending.
 
-![Recency vs Spending](images/recency_vs_spending.png)
+![Recency vs Spending](images/recency-vs-spending.png)
 
 ### Dashboard Preview
 
 The complete dashboard, including KPIs, interactive filters, visualizations, and customer details:
 
-[View Customer Segmentation Dashboard (PDF)](dashboard/Dashboard.pdf)
+[View Customer Segmentation Dashboard (PDF)](dashboard/Customer%20Segmentation%20Dashboard.pdf)
 
 ## Technologies Used
 
